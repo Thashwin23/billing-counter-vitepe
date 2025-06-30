@@ -25,3 +25,216 @@ body {
     text-wrap: balance;
   }
 }
+
+/* Completely remove all right borders from table headers and cells */
+.ant-table-thead > tr > th,
+.ant-table-tbody > tr > td {
+  border-right: none !important;
+}
+
+/* Also remove after pseudo-elements that might render as lines */
+.ant-table-thead > tr > th::before,
+.ant-table-tbody > tr > td::before {
+  display: none !important;
+}
+
+/* Table header style */
+.ant-table-thead > tr > th {
+  background-color: #000 !important;
+  color: #fff !important;
+  font-weight: 600;
+  font-size: 12px;
+  padding: 12px 16px;
+  border-bottom: 1px solid #e0e0e0 !important;
+}
+
+/* Table body cells */
+.ant-table-tbody > tr > td {
+  color: #1f2937 !important; /* Tailwind's text-gray-800 */
+  font-size: 14px;
+  border-right: none !important;
+  font-weight: 500;
+  padding: 10px 16px;
+  border-bottom: 1px solid #e5e7eb !important; /* Tailwind's border-gray-200 */
+}
+
+/* Hover effect */
+.ant-table-tbody > tr:hover > td {
+  background-color: #dddddd !important; /* Tailwind's bg-gray-50 */
+}
+
+.custom-select-dropdown .ant-select-dropdown {
+  border-radius: 0.75rem; /* Tailwind's rounded-xl = 12px */
+  padding: 0.25rem;
+}
+
+.custom-select-dropdown .ant-select-item {
+  border-radius: 0.5rem; /* optional: round each option */
+  font-weight: 500;
+  font-size: 16px;
+  color: #151515 !important;
+}
+
+/* Antd Selctor placeholder style  */
+.ant-select-selection-placeholder {
+  padding-top: 1rem;
+}
+
+.ant-select-selector {
+  border-radius: 12px !important;
+}
+
+.custom-segmented .ant-segmented-item-selected {
+  background-color: #00a86b !important; /* Green background */
+  color: white !important; /* White text */
+}
+
+.custom-segmented .ant-segmented-item {
+  background-color: #f0f0f0 !important; /* Light gray background */
+  color: #555 !important; /* Gray text */
+  border-radius: 0.75rem !important; /* Match rounded-xl */
+  height: 2.5rem !important;
+  font-size: 16px;
+  font-weight: 500;
+}
+
+.ant-slider-track {
+  background-color: #36bc69 !important; /* Tailwind's green-500 */
+}
+
+/* Rail (unfilled part) */
+.ant-slider-rail {
+  background-color: #cecece !important; /* Tailwind's gray-200 */
+}
+
+/* Handle (knob) */
+.ant-slider-handle {
+  background-color: #36bc69 !important;
+  border-color: #36bc69 !important;
+  box-shadow: none !important;
+}
+
+/* Antd mask  */
+
+.custom-mask {
+  background: rgb(0 0 0 / 3%) !important;
+}
+
+.removeShadow {
+  box-shadow: none !important;
+}
+
+/* Scoped table header style for AnalyticsTableSection */
+.analytics-table .ant-table-thead > tr > th {
+  background-color: #f5f5f5 !important;
+  color: #000000 !important;
+  font-weight: 700 !important;
+}
+
+/* Optional: Table body styles for consistency */
+.analytics-table .ant-table-tbody > tr > td {
+  background-color: #ffffff !important;
+  color: #000000 !important;
+}
+
+.selectionStyle .ant-select-selection-item {
+  font-weight: 500 !important;
+  color: #858585 !important;
+}
+
+/* styles.css or globals.css */
+
+/* Base segment group */
+.custom-segment .ant-segmented-group {
+  gap: 8px;
+}
+
+/* Left segment styles */
+.custom-left .ant-segmented-item {
+  background-color: #e6e6e6;
+  color: #6e6e6e;
+  border-radius: 6px;
+  padding: 4px;
+  font-weight: 500;
+  font-size: 16px;
+}
+
+.custom-left .ant-segmented-item-selected {
+  background-color: #eaf4e7 !important;
+  color: #36bc69 !important;
+}
+
+/* Right segment styles */
+.custom-right .ant-segmented-item {
+  background-color: transparent;
+  color: black;
+  font-weight: 400;
+  border-radius: 5px;
+  padding: 4px 5px;
+  font-weight: 500;
+}
+
+.custom-right .ant-segmented-item-selected {
+  background-color: #151515 !important;
+  color: white !important;
+  font-weight: 400;
+}
+
+.g2-tooltip {
+  border-top: 2px solid #36bc69 !important;
+}
+
+.g2-tooltip-marker {
+  background-color: #36bc69 !important;
+}
+
+/* Hide scrollbar but allow scrolling */
+.hide-scrollbar {
+  scrollbar-width: none; /* Firefox */
+  -ms-overflow-style: none; /* IE and Edge */
+}
+
+.hide-scrollbar::-webkit-scrollbar {
+  display: none; /* Chrome, Safari, and Opera */
+}
+
+/* Antd Upload drag and drop area  */
+.ant-upload.ant-upload-btn {
+  padding: 0px !important;
+  overflow: hidden !important;
+  height: 8rem !important;
+}
+
+/* customer table */
+/* Scoped table body background */
+.custom-customer-table .ant-table-tbody > tr > td {
+  background-color: #f9f9f9; /* light gray or custom */
+}
+
+/* Pagination color customization */
+.custom-customer-table .ant-pagination-item a {
+  color: #fff; /* blue text */
+}
+
+.custom-customer-table .ant-pagination-item-active {
+  background-color: #535353;
+  border-color: #151515;
+}
+
+.custom-customer-table .ant-pagination-item-active a {
+  color: white;
+}
+
+.custom-customer-table .ant-table-tbody > tr:hover > td {
+  background-color: #e6f7ff;
+}
+
+.custom-checkbox .ant-checkbox-checked .ant-checkbox-inner {
+  background-color: #535353; /* Green (you can use any color) */
+  border-color: #151515;
+}
+
+/* Optional: change tick icon color */
+.custom-checkbox .ant-checkbox-checked .ant-checkbox-inner::after {
+  border-color: white; /* The checkmark/tick color */
+}
