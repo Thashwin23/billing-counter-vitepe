@@ -1,7 +1,6 @@
 import { DM_Sans } from "next/font/google";
 import "../app/globals.css";
 import { ConfigProvider } from "antd";
-import GeneralContextProvider from "./context/GeneralContextProvider";
 
 const dmSans = DM_Sans({
   subsets: ["latin"],
